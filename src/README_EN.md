@@ -1,4 +1,4 @@
-# VulSCA — Software Composition Analysis Based on Function Communities
+# VulSCA 
 
 VulSCA detects the use of third-party libraries (TPLs) in target repositories (Repos) by performing community detection on function call graphs of C/C++ projects and extracting structural and semantic features.
 
